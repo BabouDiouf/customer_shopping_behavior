@@ -1,0 +1,22 @@
+﻿# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Configuration locale et secrets
+.env
+.env.*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
