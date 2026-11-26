@@ -8,6 +8,18 @@ L'objectif est d'exploiter les données avec Python, SQL Server et Power BI afin
 
 Le projet couvre plusieurs étapes du processus d'analyse de données : préparation, nettoyage, exploration, analyse SQL et visualisation interactive.
 
+### Aperçu du projet
+
+Découvrez une démonstration du tableau de bord interactif réalisé avec Power BI.
+
+![Démo du projet Customer Shopping Behavior](./_demo.gif)
+
+**Capture du tableau de bord Power BI**
+
+![Dashboard Customer Shopping Behavior](./Capture_Ecran.PNG)
+
+📄 [Consulter la présentation complète du projet (PDF)](./_Présentation_du_Projet.pdf)
+
 ## 2. Objectifs du projet
 
 - Analyser les habitudes et les comportements d'achat des clients.
@@ -96,6 +108,14 @@ Il intègre notamment :
 - Des segments interactifs permettant de filtrer les analyses selon plusieurs caractéristiques des clients et des achats.
 
 Cette conception permet d'explorer différentes perspectives commerciales sans multiplier les pages du rapport.
+
+### Livrables complémentaires
+
+Le dépôt contient également :
+
+- Une démonstration animée du tableau de bord (`_demo.gif`).
+- Une capture d'écran du rapport Power BI (`Capture_Ecran.PNG`).
+- Une présentation PDF détaillant le contexte, la méthodologie, les analyses et les principaux résultats du projet (`_Présentation_du_Projet.pdf`).
 
 ## 8. Principaux résultats de l'analyse
 
