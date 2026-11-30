@@ -2,7 +2,7 @@
 
 ## 1. Présentation du projet
 
-📄 [Consulter la présentation complète du projet (PDF)](./_Présentation_du_Projet.pdf)
+📊 Présentation PowerPoint : [Consulter la présentation complète du projet (PDF)](./_Présentation_du_Projet.pdf)
 
 ### Contexte métier
 
