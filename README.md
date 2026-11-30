@@ -2,6 +2,10 @@
 
 ## 1. Présentation du projet
 
+📄 [Consulter la présentation complète du projet (PDF)](./_Présentation_du_Projet.pdf)
+
+### Contexte métier
+
 Ce projet porte sur l'analyse des comportements d'achat des clients d'une enseigne de distribution à partir d'un jeu de données de 3 900 observations.
 
 L'objectif est d'exploiter les données avec Python, SQL Server et Power BI afin d'identifier les habitudes d'achat, d'étudier les performances commerciales et de dégager des enseignements utiles à la prise de décision.
@@ -17,8 +21,6 @@ Découvrez une démonstration du tableau de bord interactif réalisé avec Power
 **Capture du tableau de bord Power BI**
 
 ![Dashboard Customer Shopping Behavior](./Capture_Ecran.PNG)
-
-📄 [Consulter la présentation complète du projet (PDF)](./_Présentation_du_Projet.pdf)
 
 ## 2. Objectifs du projet
 
